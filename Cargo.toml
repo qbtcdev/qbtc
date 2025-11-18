@@ -8,3 +8,4 @@ resolver = "2"
 # See https://github.com/rust-bitcoin/rust-bitcoin/pull/4284#pullrequestreview-2714442229
 [patch.crates-io.bitcoin_hashes]
 path = "hashes"
+liboqs = "0.10"
